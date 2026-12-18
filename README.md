@@ -1,7 +1,11 @@
 New Read.Me On WIP ! ! !
 
-<img width="554" height="554" alt="image" src="https://github.com/user-attachments/assets/d51482c1-64cd-4689-abcd-a9dfe4fc4fb6" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/d51482c1-64cd-4689-abcd-a9dfe4fc4fb6" />
 
-[ᴀᴛᴀʙᴏᴏᴋ](https://kioyki.atabook.org/)
+ꜱɪɢɴ ᴍʏ [ᴀᴛᴀʙᴏᴏᴋ](https://kioyki.atabook.org/)
 
-Artist of this artwork is haven (@veilrynn)
+ᴄʜᴇᴄᴋ ᴍʏ [ʀᴇɴᴛʀʏ.ᴄᴏ](https://rentry.co/Kioyki) ꜰᴏʀ ᴀ ꜱᴍᴀʟʟ ɪɴꜰᴏ ᴀʙᴏᴜᴛ ᴍᴇ !
+
+ʏᴏᴜ ᴄᴀɴ ᴄᴏʟᴏʀ ᴍʏ [ᴛʀᴇᴇ](https://colormytree.me/2026/01M8VAAV0Y5TZ8DZQF9KS4NQSF) ᴏʀ ᴅᴇᴄᴏ ᴍʏ [ᴛʀᴇᴇ](https://decomytree.top/invite/D0EF83)
+
+ᴛʜɪꜱ ᴀʀᴛᴡᴏʀᴋ ɪꜱ ᴍᴀᴅᴇ ʙʏ ʜᴀᴠᴇɴ (@ᴠᴇɪʟʀʏɴɴ)
