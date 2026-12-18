@@ -1,4 +1,4 @@
-New Read.Me On WIP ! ! !
+ɴᴇᴡ ʀᴇᴀᴅ.ᴍᴇ ᴏɴ ᴡɪᴘ ! ! !
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/d51482c1-64cd-4689-abcd-a9dfe4fc4fb6" />
 
