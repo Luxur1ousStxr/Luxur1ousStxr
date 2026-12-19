@@ -10,7 +10,7 @@
 
 ᴄʜᴇᴄᴋ ᴍʏ [ʀᴇɴᴛʀʏ.ᴄᴏ](https://rentry.co/Kioyki) ꜰᴏʀ ᴀ ꜱᴍᴀʟʟ ɪɴᴛʀᴏᴅᴜᴄᴛɪᴏɴ ᴀʙᴏᴜᴛ ᴍᴇ !
 
-ʏᴏᴜ ᴄᴀɴ ᴄᴏʟᴏʀ ᴍʏ [ᴛʀᴇᴇ](https://colormytree.me/2026/01M8VAAV0Y5TZ8DZQF9KS4NQSF) ᴏʀ ᴅᴇᴄᴏ ᴍʏ [ᴛʀᴇᴇ](https://decomytree.top/invite/D0EF83)
+ʏᴏᴜ ᴄᴀɴ ᴄᴏʟᴏʀ ᴍʏ [1stᴛʀᴇᴇ](https://colormytree.me/2026/01M8VAAV0Y5TZ8DZQF9KS4NQSF) ᴏʀ ᴅᴇᴄᴏ ᴍʏ [2ndᴛʀᴇᴇ](https://decomytree.top/invite/D0EF83) ᴏʀ [3rdᴛʀᴇᴇ](https://decomytree.net/t/wqkjmwyd) (Recommended Tree are 1st and 3rd Thankyou)
 
 ᴛʜɪꜱ ᴀʀᴛᴡᴏʀᴋ ɪꜱ ᴍᴀᴅᴇ ʙʏ ʜᴀᴠᴇɴ (@ᴠᴇɪʟʀʏɴɴ)
 
