@@ -1,4 +1,6 @@
 <div align="center">
+  
+![Static Badge](https://img.shields.io/badge/Parrots-50_million-green)
 
 ɴᴇᴡ ʀᴇᴀᴅ.ᴍᴇ ᴏɴ ᴡɪᴘ ! ! !
 
