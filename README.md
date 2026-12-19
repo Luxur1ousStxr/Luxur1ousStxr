@@ -4,7 +4,7 @@
 
 ꜱɪɢɴ ᴍʏ [ᴀᴛᴀʙᴏᴏᴋ](https://kioyki.atabook.org/)
 
-ᴄʜᴇᴄᴋ ᴍʏ [ʀᴇɴᴛʀʏ.ᴄᴏ](https://rentry.co/Kioyki) ꜰᴏʀ ᴀ ꜱᴍᴀʟʟ ɪɴꜰᴏ ᴀʙᴏᴜᴛ ᴍᴇ !
+ᴄʜᴇᴄᴋ ᴍʏ [ʀᴇɴᴛʀʏ.ᴄᴏ](https://rentry.co/Kioyki) ꜰᴏʀ ᴀ ꜱᴍᴀʟʟ ɪɴᴛʀᴏᴅᴜᴄᴛɪᴏɴ ᴀʙᴏᴜᴛ ᴍᴇ !
 
 ʏᴏᴜ ᴄᴀɴ ᴄᴏʟᴏʀ ᴍʏ [ᴛʀᴇᴇ](https://colormytree.me/2026/01M8VAAV0Y5TZ8DZQF9KS4NQSF) ᴏʀ ᴅᴇᴄᴏ ᴍʏ [ᴛʀᴇᴇ](https://decomytree.top/invite/D0EF83)
 
