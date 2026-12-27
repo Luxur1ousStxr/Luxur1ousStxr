@@ -10,7 +10,6 @@
 
 ᴄʜᴇᴄᴋ ᴍʏ [ʀᴇɴᴛʀʏ.ᴄᴏ](https://rentry.co/Kioyki) ꜰᴏʀ ᴀ ꜱᴍᴀʟʟ ɪɴᴛʀᴏᴅᴜᴄᴛɪᴏɴ ᴀʙᴏᴜᴛ ᴍᴇ !
 
-ʏᴏᴜ ᴄᴀɴ ᴄᴏʟᴏʀ ᴍʏ [1stᴛʀᴇᴇ](https://colormytree.me/2026/01M8VAAV0Y5TZ8DZQF9KS4NQSF) ᴏʀ ᴅᴇᴄᴏ ᴍʏ [2ndᴛʀᴇᴇ](https://decomytree.net/t/wqkjmwyd)
 
 
 ᴛʜɪꜱ ᴀʀᴛᴡᴏʀᴋ ɪꜱ ᴍᴀᴅᴇ ʙʏ ʜᴀᴠᴇɴ (@ᴠᴇɪʟʀʏɴɴ)
